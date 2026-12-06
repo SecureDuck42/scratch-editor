@@ -1,8 +1,7 @@
-# scratch-editor: The Scratch Editor Monorepo
 
-If you'd like to use Scratch, please visit the [Scratch website](https://scratch.mit.edu/). You can build your own
-Scratch project by pressing "Create" on that website or by visiting <https://scratch.mit.edu/projects/editor/>.
 
+If you'd like to use MulnixippoMod please visit the [MulnixippoMod website](https://SecureDuck42.github.io). You can build your own
+MulnixippoMod project by pressing "Create" on that website.
 This is a source code repository for the packages that make up the Scratch editor and a few additional support
 packages. Use this if you'd like to learn about how the Scratch editor works or to contribute to its development.
 
