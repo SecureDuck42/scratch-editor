@@ -2,8 +2,8 @@
 
 If you'd like to use MulnixippoMod please visit the [MulnixippoMod website](https://SecureDuck42.github.io). You can build your own
 MulnixippoMod project by pressing "Create" on that website.
-This is a source code repository for the packages that make up the Scratch editor and a few additional support
-packages. Use this if you'd like to learn about how the Scratch editor works or to contribute to its development.
+This is a source code repository for the packages that make up the MulnixippoMod editor and a few additional support
+packages. Use this if you'd like to learn about how the MulnixippoMod editor works or to contribute to its development.
 
 ## What's in this repository?
 
@@ -34,30 +34,6 @@ Most of this repository is licensed under the [GNU Affero General Public License
 Each package's `license` field in its `package.json` and the `LICENSE` file beside it say which license applies to
 that package. The license texts live in `LICENSES/`, named by SPDX identifier, and `npm run update-legal` copies the
 right one into each package (and the repository root) based on its `license` field. CI checks that they match.
-
-## Monorepo migration
-
-### What's going on?
-
-We're migrating the Scratch editor packages into this monorepo. This will allow us to manage all the packages that
-make up the Scratch editor in one place, making  it easier to manage dependencies and make changes that affect
-multiple packages.
-
-### Why are there only a few packages in this repo?
-
-We're migrating packages in stages. The current plan, which is subject to change, has us migrating repositories in
-four batches. We plan to complete the migration within 2025.
-
-### What will happen to the existing repositories?
-
-The existing repositories will be archived and made read-only. Those repositories contain valuable work and
-information, including but not limited to issues and pull requests. We plan to keep that information available for
-reference, and to selectively migrate it to this new repository.
-
-## Thank you
-
-Scratch would not be what it is today without help from the global community of Scratchers and open-source
-contributors. Thank you for your contributions and support. _[Scratch on!](https://scratch.mit.edu/projects/65347738/fullscreen/)_
 
 ## Donate
 
